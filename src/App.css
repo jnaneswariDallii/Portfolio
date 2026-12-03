@@ -1,0 +1,253 @@
+
+/* ===== MODERN DEVELOPER COLOUR THEME ===== */
+
+.portfolio {
+  background: #080d1b;
+  color: #f8fafc;
+}
+
+/* NAVBAR NAME */
+
+.navbar .logo {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.bracket {
+  color: #a78bfa !important;
+}
+
+.name-white {
+  color: #ffffff !important;
+}
+
+.name-blue {
+  color: #38bdf8 !important;
+}
+
+.name-pink {
+  color: #f0abfc !important;
+}
+
+/* HERO NAME */
+
+.hero-name {
+  color: #ffffff !important;
+}
+
+.hero-name span {
+  background: linear-gradient(
+    90deg,
+    #a78bfa,
+    #38bdf8,
+    #f0abfc
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading h2 span,
+.about-text h3 span,
+.contact-content h2 span {
+  background: linear-gradient(90deg, #a78bfa, #38bdf8, #f0abfc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* PROFILE IMAGE */
+
+.hero-image-area {
+  position: relative;
+  isolation: isolate;
+}
+
+.image-frame {
+  border: 3px solid transparent !important;
+  background:
+    linear-gradient(#10172a, #10172a) padding-box,
+    linear-gradient(135deg, #a78bfa, #38bdf8, #f0abfc) border-box !important;
+  box-shadow: 0 0 35px rgba(167, 139, 250, 0.35);
+}
+
+/* BUBBLES */
+
+.bubble-layer {
+  position: absolute;
+  inset: -35px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.bubble {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  animation: floatBubble 4s ease-in-out infinite;
+  box-shadow: 0 0 25px currentColor;
+  opacity: 0.85;
+}
+
+.bubble-1 {
+  width: 22px;
+  height: 22px;
+  background: #a78bfa;
+  color: #a78bfa;
+  top: 8%;
+  left: 15%;
+}
+
+.bubble-2 {
+  width: 35px;
+  height: 35px;
+  background: #38bdf8;
+  color: #38bdf8;
+  top: 18%;
+  right: 10%;
+  animation-delay: 1s;
+}
+
+.bubble-3 {
+  width: 16px;
+  height: 16px;
+  background: #f0abfc;
+  color: #f0abfc;
+  top: 48%;
+  left: 2%;
+  animation-delay: 2s;
+}
+
+.bubble-4 {
+  width: 28px;
+  height: 28px;
+  background: #34d399;
+  color: #34d399;
+  bottom: 18%;
+  right: 5%;
+  animation-delay: 1.5s;
+}
+
+.bubble-5 {
+  width: 18px;
+  height: 18px;
+  background: #818cf8;
+  color: #818cf8;
+  bottom: 5%;
+  left: 22%;
+  animation-delay: 2.5s;
+}
+
+.bubble-6 {
+  width: 12px;
+  height: 12px;
+  background: #38bdf8;
+  color: #38bdf8;
+  top: 5%;
+  right: 35%;
+}
+
+.bubble-7 {
+  width: 25px;
+  height: 25px;
+  background: #f0abfc;
+  color: #f0abfc;
+  bottom: 35%;
+  left: 8%;
+}
+
+.bubble-8 {
+  width: 14px;
+  height: 14px;
+  background: #a78bfa;
+  color: #a78bfa;
+  top: 35%;
+  right: 1%;
+}
+
+.bubble-9 {
+  width: 20px;
+  height: 20px;
+  background: #34d399;
+  color: #34d399;
+  bottom: 8%;
+  right: 35%;
+}
+
+.bubble-10 {
+  width: 10px;
+  height: 10px;
+  background: #38bdf8;
+  color: #38bdf8;
+  top: 65%;
+  right: 15%;
+}
+
+@keyframes floatBubble {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-25px);
+  }
+}
+
+/* BUTTON COLOURS */
+
+.primary-btn {
+  background: linear-gradient(90deg, #8b5cf6, #0ea5e9) !important;
+  color: white !important;
+  border: none;
+}
+
+.primary-btn:hover {
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.5);
+}
+
+/* SKILL CARDS */
+
+.skill-card:hover,
+.project-card:hover,
+.stat-card:hover {
+  border-color: #8b5cf6 !important;
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.15);
+}
+
+/* ICON COLOURS */
+
+.skill-icon,
+.journey-title svg {
+  color: #a78bfa;
+}
+
+/* TAGS */
+
+.project-tags span,
+.score {
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+/* SOCIAL LINKS */
+
+.social-links a:hover,
+.footer-socials a:hover {
+  color: #38bdf8;
+  border-color: #a78bfa;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .hero-name {
+    font-size: 55px;
+  }
+
+  .bubble-layer {
+    inset: -15px;
+  }
+}

@@ -209,15 +209,14 @@ function App() {
 
           </div>
 
-          {/* SIMPLE ROUND PROFILE IMAGE */}
           <div className="hero-image-area">
-            <div className="image-frame">
-              <img
-                src="public/image.jpg.jpeg"
-                alt="Jnaneswari Dalli"
-              />
-            </div>
-          </div>
+  <div className="image-frame">
+    <img
+      src="/image.jpg.jpeg"
+      alt="Jnaneswari Dalli"
+    />
+  </div>
+</div>
 
         </div>
 

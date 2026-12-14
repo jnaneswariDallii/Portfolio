@@ -213,7 +213,7 @@ function App() {
           <div className="hero-image-area">
             <div className="image-frame">
               <img
-                src="/profile.jpg.jpeg"
+                src="public/image.jpg.jpeg"
                 alt="Jnaneswari Dalli"
               />
             </div>
